@@ -184,10 +184,12 @@ Lucky for us, Wheeler marks anything in double quotes as being in the 'string' c
     >> print "Hello, world!"
     Hello, world!
 
-Ah, there you are being clever again. Yes, this works too. TEN POINTS TO WHIFFLEBALL!
+Ah, there you are being clever again. Yes, this works too:
 
     >> "Hello, world!" print
     Hello, world!
+
+**TEN POINTS TO WHIFFLEBALL!**
 
 ### LESSON: PATTERNS CAN MATCH ON LITERAL OR RELATED CATEGORIES.
 
@@ -215,7 +217,6 @@ THE END!
 
 
 *Giggity.*
-
 
 
 
