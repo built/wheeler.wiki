@@ -122,7 +122,7 @@ Quiet! Quiet time. Library voices.
 
 Seriously, you have to believe or it won't work. It's like dowsing. Or nuclear fusion.
 
-This snippet of code is called a Transition. No, it won't turn lead into gold or bend genders (either of which could be interesting and/or lucrative). Instead, transitions are how Wheeler gets things done. You'll notice three built-in categories: transition, pattern, and action.
+This snippet of code is called a *Transition*. No, it won't turn lead into gold or bend genders (either of which could be interesting and/or lucrative). Instead, transitions are how Wheeler gets things done. You'll notice three built-in categories: transition, pattern, and action.
 
 ### LESSON: TRANSITIONS ARE COMPOSED OF A PATTERN AND AN ACTION
 
