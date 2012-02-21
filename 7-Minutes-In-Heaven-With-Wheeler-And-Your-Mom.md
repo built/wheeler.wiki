@@ -50,11 +50,11 @@ A ROYALE WITH CHEESE!
 
 Jeez. Keep up.
 
-BEHOLD THE CATEGORY ACCELERATOR!
+##### BEHOLD THE CATEGORY ACCELERATOR!
 
 Did you notice how we made that relation between 'car' and 'red'? We just put the two things next to each other. That's it. You do that in a Wheeler statement and ZAP, things are connected, forever, in holy matrimony.
 
->> "You" "Your mom"
+    >> "You" "Your mom"
 
 
 Ew! You have issues. Seriously. 
@@ -68,7 +68,8 @@ KABLAMO!
 Fallout? Worse: Side effects!
 
 
-MY GOD IT'S FULL OF STATE.
+####MY GOD, IT'S FULL OF STATE!
+<hr>
 
 
 ### LESSON: INTERACTIONS CREATE RELATIONS
@@ -91,33 +92,33 @@ MILEPOST LAZY 8
 ----------------
 
 
-Let's review what we know so far. Everything is a category, all categories already exist (conceptually), putting categories together in a statement and evaluating that statement causes interactions between categories, which in turn establish relations between categories, and that's HOW BABBY GET MADE.
+Let's review what we know so far. Everything is a category, all categories already exist (conceptually), putting categories together in a statement and evaluating that statement causes interactions between categories, which in turn establish relations between categories, and that's **HOW BABBY GET MADE**.
 
 
 Fantastic. So if you're still sober, what we're saying is that Wheeler is all about data, and building relationships between pieces of data. Think about your favorite programming language that isn't Wheeler. What does it do with data? Perhaps data structures or objects? And those things connect with other things, right? The crime you've just witnessed is Wheeler's way of dealing with data instead of using data structures or objects.
 
-NO ONE SAY GRAPH THEORY OR THE GOPHER GETS IT!
+**NO ONE SAY GRAPH THEORY OR THE GOPHER GETS IT!**
 
 
 ------------
-OK, STRETCH.
+##OK, STRETCH.
 
 
-Sweet, so you can connect some stuff and then it just sits there. WHAT AN AWESOME PROGRAMMING LANGUAGE.
+Sweet, so you can connect some stuff and then it just sits there. **WHAT AN AWESOME PROGRAMMING LANGUAGE.**
 
 
 Happily, Buddha provide. Actually, Wheeler provide, but it's more fun to rope in the Buddha so we seem hip and mystical. 
 
-What is actually provided? Categories. REMEMBER LESSON 1? C'mon!
+What is actually provided? Categories. **REMEMBER LESSON 1?** C'mon!
 
 ---
 
 Quiet! Quiet time. Library voices.
 
 
-PONDER THE FOLLOWING CODE WITH GREAT REVERENCE.
+**PONDER THE FOLLOWING CODE WITH GREAT REVERENCE.**
 
->> transition (pattern foo) (action bar)
+    >> transition (pattern foo) (action bar)
 
 Seriously, you have to believe or it won't work. It's like dowsing. Or nuclear fusion.
 
@@ -134,22 +135,22 @@ So in the code, 'action' and 'bar' are now related, but 'bar' and 'transition' a
 More on that never.
 
 
-MIRA, DIEGO! 
+###MIRA, DIEGO! 
 (Look, Cornelius!)
 
->>  transition (pattern fast car) (action print "WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD")
->> fast car
-WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD
+    >> transition (pattern fast car) (action print "WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD")
+    >> fast car
+    WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD
 
 Now, at this point the gears might start turning in your head.
 
 If relations go both ways...
 
->> car fast
-WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD
+    >> car fast
+    WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD
 
 
-YOU ARE A GODDAMNED GENUIS PRIVATE! YOU ARE GOING TO BE A GENERAL SOME DAY!
+**YOU ARE A GODDAMNED GENIUS PRIVATE! YOU ARE GOING TO BE A GENERAL SOME DAY!**
 
 ### LESSON: TRANSITIONS MAKE THINGS HAPPEN.
 
@@ -157,36 +158,36 @@ YOU ARE A GODDAMNED GENUIS PRIVATE! YOU ARE GOING TO BE A GENERAL SOME DAY!
 
 Hey, wait. Aren't these programming language intros supposed to have a "Hello, world!" program?
 
-DAMN IT, I FORGOT.
+**DAMN IT, I FORGOT.**
 
 Sorry. 
 
 Here you go:
 
->> print "Hello, world!"
-Hello, world!
+    >> print "Hello, world!"
+    Hello, world!
 
 Can I go home now? Oh. I should show you how this works. Okay, super-serious time. Everyone have on their super-serious faces?
 
-CUE SCOOBY-DOO EXPLORING-THE-MANSION MUSIC.
+*CUE SCOOBY-DOO EXPLORING-THE-MANSION MUSIC.*
 
-Wheeler has some built-in categories, including one that lets you print things out. Otherwise things would get boring, like Q on the porch with the dog.
+Wheeler has some built-in categories, including one that lets you print things out. Otherwise things would get boring.
 
 Here's the definition for 'print':
 
-transition (pattern print (string) ) (action STDOUT)
+    transition (pattern print (string) ) (action STDOUT)
 
 English translation: Any time the 'print' category interacts with a category that is related to 'string', print that category out on STDOUT.
 
 Lucky for us, Wheeler marks anything in double quotes as being in the 'string' category. So this works:
 
->> print "Hello, world!"
-Hello, world!
+    >> print "Hello, world!"
+    Hello, world!
 
 Ah, there you are being clever again. Yes, this works too. TEN POINTS TO WHIFFLEBALL!
 
->> "Hello, world!" print
-Hello, world!
+    >> "Hello, world!" print
+    Hello, world!
 
 ### LESSON: PATTERNS CAN MATCH ON LITERAL OR RELATED CATEGORIES.
 
@@ -213,8 +214,7 @@ THE END!
 
 
 
-Giggity.
-
+*Giggity.*
 
 
 
