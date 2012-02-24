@@ -96,7 +96,7 @@ Another option is to use brackets instead of parentheses and skip the commas.
 * multi-line code/strings
 * comment marker
 * transition arrow syntax
-* Concise relation syntax
+* concise relation syntax
 
 
 
