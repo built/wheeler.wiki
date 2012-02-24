@@ -1,6 +1,6 @@
 This is a general roadmap for the Wheeler programming language. Everything has been lumped together here for the time being. These are notions for the future direction of the language and its implementation. Feedback is appreciated.
 
-Topics w/ TO-DOs:
+Topics:
 
 1. Interpreter
 2. Syntax
