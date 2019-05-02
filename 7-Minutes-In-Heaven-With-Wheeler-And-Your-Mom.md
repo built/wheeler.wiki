@@ -68,7 +68,7 @@ KABLAMO!
 Fallout? Worse: Side effects!
 
 
-####MY GOD, IT'S FULL OF STATE!
+#### MY GOD, IT'S FULL OF STATE!
 <hr>
 
 
@@ -101,7 +101,7 @@ Fantastic. So if you're still sober, what we're saying is that Wheeler is all ab
 
 
 ------------
-##OK, STRETCH.
+## OK, STRETCH.
 
 
 Sweet, so you can connect some stuff and then it just sits there. **WHAT AN AWESOME PROGRAMMING LANGUAGE.**
@@ -135,7 +135,7 @@ So in the code, 'action' and 'bar' are now related, but 'bar' and 'transition' a
 More on that never.
 
 
-###MIRA, DIEGO! 
+### MIRA, DIEGO! 
 (Look, Cornelius!)
 
     >> transition (pattern fast car) (action print "WORLD'S BIGGEST TRACY CHAPMAN FAN ON BOARD")
